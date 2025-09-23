@@ -77,5 +77,5 @@ DSL для оркестровки [Saga Pattern](https://microservices.io/patter
 ## Материалы для изучения
 
 1. [**Симон Сенлорен - Введение в Elixir**](https://www.ozon.ru/product/vvedenie-v-elixir-vvedenie-v-funktsionalnoe-programmirovanie-senloren-simon-eyzenberg-devid-1205134519/?from_sku=1205134519&oos_search=false&tab=reviews)
-2. Официальная документация и руководства на [elixir-lang.org](https://elixir-lang.org/docs.html)
-3. [Руководство по стилю Elixir (Community driven)?](https://github.com/sofialapteva/elixir_style_guide/blob/russian/README_ru.md#%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%BB%D1%8B)
+2. Официальная документация на [elixir-lang.org](https://elixir-lang.org/docs.html)
+3. Style Guide?: [Руководство по стилю Elixir (Community driven)](https://github.com/sofialapteva/elixir_style_guide/blob/russian/README_ru.md#%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%BB%D1%8B)
